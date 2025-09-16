@@ -1,0 +1,24 @@
+hardware:
+  type: superconducting
+  qubit_count: 100
+  connectivity: linear
+  gate_errors:
+    h: 0.001
+    x: 0.001
+    cx: 0.01
+    rz: 0.002
+
+optimization:
+  level: high
+  enable_gate_cancellation: true
+  enable_commutation: true
+
+verification:
+  enable_type_checking: true
+  enable_equivalence_checking: true
+  tolerance: 1e-10
+
+execution:
+  quantum_backend: simulator
+  shots: 1024
+  precision: medium

@@ -1,0 +1,14 @@
+# Core dependencies
+llvmlite>=0.40.0
+numpy>=1.22.0
+scipy>=1.9.0
+networkx>=3.0
+
+# Quantum framework (Qiskit only - no Rust dependency)
+qiskit>=0.42.0
+
+# Development tools
+pytest>=7.3.0
+pytest-cov>=4.0.0
+black>=23.3.0
+mypy>=1.2.0pyyaml>=6.0
